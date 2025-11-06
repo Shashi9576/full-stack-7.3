@@ -1,0 +1,13 @@
+body { font-family: Arial, sans-serif; background:#f3f4f6; padding:20px; }
+.container { max-width:600px; margin:0 auto; background:#fff; padding:18px; border:1px solid #ddd; }
+h1 { text-align:center; }
+.joinForm { display:flex; gap:8px; margin-bottom:12px; }
+.joinForm input { flex:1; padding:8px; }
+.joinForm button { padding:8px 12px; }
+.chatArea { display:flex; flex-direction:column; gap:8px; }
+.messages { height:320px; overflow:auto; border:1px solid #ccc; padding:8px; background:#fafafa; }
+.msg { margin-bottom:8px; }
+.sys { margin-bottom:8px; color:#666; font-style:italic; }
+.sendForm { display:flex; gap:8px; }
+.sendForm input { flex:1; padding:8px; }
+.sendForm button { padding:8px 12px; }
